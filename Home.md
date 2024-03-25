@@ -1,3 +1,3 @@
-Welcome to the commander wiki!
+Welcome to the Commander wiki!
 
-### commander is currently in beta!
+### Commander is currently in beta!
