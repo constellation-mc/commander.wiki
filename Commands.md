@@ -24,6 +24,16 @@ This command type expects a selector and either a list of commands or a function
 }
 ```
 
+#### Command Macros
+
+If you opt into specifying commands using the array, you are a given an option of using command macros.
+
+A macro is a simple `${{selector[field]}}` block, which allows you to dynamically insert info from selectors. There are two types of macros: string and arithmetic.
+
+A string macro is self-explanatory, it will insert a string into the command, for example `"/say hi, my name is ${{origin[world/key]}}!"` will say `hi, my name is minecraft:overworld` in the overworld.
+
+An arithmetic macro is a lot more interesting. Arithmetic expressions can be mixed using mathematical expressions. For example: `${{( minecraft:this_entity[x] + minecraft:this_entity[rot/x]) / 100}}`.
+
 ### `commander:cancel`
 This is a special command type that can only be used with supported event types.
 
