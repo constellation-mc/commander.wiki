@@ -1,14 +1,20 @@
 Events in Commander are points during gameplay when your [commands](https://github.com/constellation-mc/commander/wiki/Commands) will be invoked.
 
+## Introduction to subscriptions
+
 An event declaration in your subscription file is an identifier of the event you want to subscribe to. An event can accept additional parameters in the `parameters` block, but built-in events do not require them (right now).
 
 ```json
-"event": "commander:after_killed_by_other"
+{
+  "event": "commander:after_killed_by_other"
+}
 ```
 
 ```json
-"event": "modid:custom_event",
-"parameters": {
+{
+  "event": "modid:custom_event",
+  "parameters": {
+  }
 }
 ```
 
