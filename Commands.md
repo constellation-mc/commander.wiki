@@ -36,6 +36,8 @@ A string macro is self-explanatory, it will insert a string into the command, fo
 
 An arithmetic macro is a lot more interesting. Arithmetic macros are supported by [Arithmetica](https://github.com/constellation-mc/commander/wiki/Arithmetica). You can learn more about mathematical expressions on that page.
 
+Arithmetic macros always return a floating point number (`1.7480`), but you can truncate the floating point by adding `(long)` to your expression like so: `$(long){{random(0, 34)}}`
+
 ### `commander:cancel`
 This is a special command type that can only be used with supported event types.
 
