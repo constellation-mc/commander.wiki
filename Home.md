@@ -1,6 +1,7 @@
 Welcome to the Commander wiki!
 
-### Currently in beta!
+> [!WARN]
+> Commander is currently in beta!
 
 Commander is an extension of the vanilla data pack system. As such, there are no client-side features available, everything is executed on the server.
 
